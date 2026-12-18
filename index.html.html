@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Faisal Khalid Hassan | Computer Vision & Medical Imaging</title>
+<meta name="claude:search" content="Personal portfolio of Faisal Khalid Hassan, a First-Class Computer Engineering graduate focused on machine learning and computer vision for medical imaging. Four pages: Home, Projects, About me and Contact. Pale clinical palette with indigo and pink stain accents and a serif and sans pairing. Similar to an academic researcher CV website.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EDF1F5;--sf:#F8FAFC;--ink:#15202B;--mute:#55657A;--line:#CBD5E1;--a:#3A3F9C;--b:#D9608A;
+--serif:"Fraunces",Georgia,"Times New Roman",serif;--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10151F;--sf:#171E2B;--ink:#E6EBF2;--mute:#9AA8BC;--line:#2B3648;--a:#A3A9F7;--b:#F08DB0;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#10151F;--sf:#171E2B;--ink:#E6EBF2;--mute:#9AA8BC;--line:#2B3648;--a:#A3A9F7;--b:#F08DB0;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--sans)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:var(--a);text-decoration-thickness:1px;text-underline-offset:3px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:0 0 1.2rem}
+h3{font-size:1.15rem}
+p{margin:.4em 0 1em;max-width:68ch}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:1080px;margin:auto;padding:.9rem 1.25rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.logo{display:inline-flex;align-items:center;gap:1rem;font:600 1.25rem var(--serif);color:var(--ink);text-decoration:none}
+.logo img{width:68px;height:68px;border-radius:50%;object-fit:cover;border:2px solid var(--sf);box-shadow:0 0 0 1px var(--line);transition:box-shadow .25s,transform .25s}
+.logo:hover img{box-shadow:0 0 0 2px var(--a);transform:scale(1.06)}
+.hero h1{max-width:18ch}
+nav{display:flex;gap:1.4rem;align-items:center}
+nav a{color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem;padding:.2rem 0;background:linear-gradient(var(--b),var(--b)) 0 100%/0 2px no-repeat;transition:background-size .3s,color .2s}
+nav a:hover,nav a:focus-visible{background-size:100% 2px}
+nav a.on{background-size:100% 2px;color:var(--a)}
+#th{border:1px solid var(--line);background:var(--sf);color:var(--ink);border-radius:99px;padding:.3rem .8rem;font:500 .85rem var(--sans);cursor:pointer;transition:border-color .2s}
+#th:hover{border-color:var(--a)}
+:focus-visible{outline:2px solid var(--a);outline-offset:3px}
+main{max-width:1080px;margin:auto;padding:2.5rem 1.25rem 4rem}
+.view{display:none}
+.view.show{display:block;animation:in .45s ease both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.hero{display:grid;grid-template-columns:1fr;gap:3rem;align-items:center;padding:1.5rem 0 2.5rem}
+.lead{font-size:1.15rem;color:var(--mute)}
+.role{font:500 1rem var(--sans);color:var(--a);margin:0 0 .8rem}
+.btns{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{display:inline-block;padding:.7rem 1.3rem;border-radius:6px;border:1px solid var(--a);font-weight:500;text-decoration:none;transition:transform .2s,background .2s,color .2s}
+.btn.p{background:var(--a);color:var(--bg)}
+.btn.p:hover{transform:translateY(-2px)}
+.btn.s:hover{background:var(--a);color:var(--bg)}
+.cap{font-size:.8rem;color:var(--mute);margin:.5rem 0 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.stat{padding:1.2rem;border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:background .25s}
+.stat:hover{background:var(--sf)}
+.stat b{display:block;font:600 1.7rem var(--serif);color:var(--a)}
+.stat span{font-size:.9rem;color:var(--mute)}
+section{margin-top:3.2rem}
+.row{display:grid;grid-template-columns:150px 1fr;gap:1.5rem;padding:1.2rem 1rem;border-top:1px solid var(--line);transition:background .25s,padding-left .25s,border-color .25s}
+.row:hover{background:var(--sf);padding-left:1.5rem;border-top-color:var(--b)}
+.when{font-size:.88rem;color:var(--mute);padding-top:.2rem}
+.row ul,.card ul{margin:.4rem 0 0;padding-left:1.1rem}
+.row li,.card li{margin:.25rem 0;max-width:70ch}
+.where{color:var(--mute);font-size:.92rem;margin:.1rem 0 .3rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.4rem}
+.card{background:var(--sf);border:1px solid var(--line);border-top:3px solid var(--a);padding:1.5rem;transition:transform .25s,box-shadow .25s,border-top-color .25s}
+.card:hover{transform:translateY(-4px);border-top-color:var(--b);box-shadow:0 12px 28px -14px color-mix(in srgb,var(--a) 55%,transparent)}
+.card .when{padding:0 0 .4rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:.8rem 0}
+.tag{font-size:.8rem;border:1px solid var(--line);border-radius:99px;padding:.1rem .7rem;color:var(--mute);transition:color .2s,border-color .2s}
+.tag:hover{color:var(--a);border-color:var(--a)}
+.res{width:100%;border-collapse:collapse;font-size:.88rem;margin:.8rem 0}
+.res th,.res td{text-align:left;padding:.35rem .5rem;border-bottom:1px solid var(--line)}
+.res th{font-weight:600;color:var(--mute)}
+.wrap{overflow-x:auto}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+.contact a.big{display:block;font:600 1.4rem var(--serif);padding:1rem 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink);transition:padding-left .25s,color .25s}
+.contact a.big:hover{padding-left:.8rem;color:var(--a)}
+.contact a.big small{display:block;font:400 .85rem var(--sans);color:var(--mute)}
+label{display:block;font-weight:500;font-size:.9rem;margin:0 0 1rem}
+input,textarea{display:block;width:100%;margin-top:.3rem;padding:.65rem .8rem;border:1px solid var(--line);border-radius:6px;background:var(--sf);color:var(--ink);font:inherit;transition:border-color .2s}
+input:focus,textarea:focus{border-color:var(--a)}
+button.btn{cursor:pointer;font:500 1rem var(--sans)}
+footer{border-top:1px solid var(--line);text-align:center;color:var(--mute);font-size:.85rem;padding:1.5rem 1rem}
+@media(max-width:820px){.hero,.two{grid-template-columns:1fr;gap:1.8rem}.row{grid-template-columns:1fr;gap:.2rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a class="logo" href="#home"><img src="data:image/jpeg;base64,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" alt="Faisal Khalid Hassan" width="44" height="44">Faisal Khalid Hassan</a>
+<nav aria-label="Main">
+<a href="#home" data-v="home">Home</a><a href="#projects" data-v="projects">Projects</a><a href="#about" data-v="about">About me</a><a href="#contact" data-v="contact">Contact</a>
+<button id="th" type="button" aria-label="Switch colour theme">Theme</button>
+</nav></div></header>
+
+<main>
+<!-- HOME -->
+<div class="view" id="v-home">
+<div class="hero">
+<div>
+<p class="role">Computer Engineer · Computer Vision for healthcare</p>
+<h1>Teaching machines to read medical images.</h1>
+<p class="lead">I’m a First-Class Computer Engineering graduate from Bayero University Kano. I want to become a medical imaging researcher, helping detect cancer, cardiovascular disease and brain tumours earlier with computer vision.</p>
+<div class="btns"><a class="btn p" href="#projects">View projects</a><a class="btn s" href="#contact">Get in touch</a></div>
+</div>
+</div>
+<div class="stats">
+<div class="stat"><b>4.70 / 5.00</b><span>CGPA, First Class Honours, top 1% of class</span></div>
+<div class="stat"><b>90.09%</b><span>Test accuracy, emotion recognition CNN</span></div>
+<div class="stat"><b>89.74%</b><span>Test accuracy, ViT-Small on breast ultrasound</span></div>
+<div class="stat"><b>3</b><span>Best Graduating Student awards</span></div>
+</div>
+<section><h2>Now</h2>
+<div class="row"><div class="when">Nov 2026 – now</div><div><h3>Python Software Programmer, Graduate Trainee</h3><p class="where">NCDMB / Renaissance Africa Energy Company Limited, Port Harcourt</p><p>Training in Python for oil and gas workflows, with an on-the-job placement starting February 2027.</p></div></div>
+<div class="row"><div class="when">Apr 2025 – now</div><div><h3>Data Science and AI Trainer</h3><p class="where">Data Science Nigeria, Bayero University Kano (DSN-BUK)</p><p>Mentoring community members in data science and AI.</p></div></div>
+</section>
+</div>
+
+<!-- PROJECTS -->
+<div class="view" id="v-projects">
+<h1>Projects</h1>
+<p class="lead">Deep learning for images, from emotion recognition to breast cancer screening, plus embedded systems work.</p>
+<section><div class="grid">
+<article class="card"><div class="when">Oct 2025 – Apr 2026 · Undergraduate thesis, Bayero University Kano</div><h3>Emotion Recognition Using Computer Vision</h3>
+<div class="tags"><span class="tag">PyTorch</span><span class="tag">OpenCV</span><span class="tag">TorchScript</span><span class="tag">PySide6/QML</span></div>
+<ul><li>Built a preprocessing and augmentation pipeline for FER2013 (18,087 48×48 grayscale images, happy and sad subset): pixel-to-image reconstruction, normalisation, horizontal flips and ±10° rotation.</li>
+<li>Trained a CNN with four convolutional and three fully connected layers. It reached 90.09% accuracy on unseen images (93.3% precision, 89.9% recall, 91.5% F1, 90.4% specificity).</li>
+<li>Exported to TorchScript and built a real-time desktop app that detects faces with OpenCV and shows live happy or sad predictions.</li></ul>
+<p><a href="https://github.com/faisalkh523/Emotion_Recognition_Using_Computer_Vision-CNN.git" target="_blank" rel="noopener">View code on GitHub</a></p></article>
+
+<article class="card"><div class="when">Nov 2026 · Medical Imaging Foundation</div><h3>Breast Ultrasound Classification (BreastMNIST)</h3>
+<div class="tags"><span class="tag">PyTorch</span><span class="tag">ResNet-18</span><span class="tag">ViT-Small</span><span class="tag">Class imbalance</span></div>
+<ul><li>Compared a custom CNN, an ImageNet-pretrained ResNet-18 and ViT-Small for malignant vs benign classification on a small, imbalanced dataset (546 train, 78 validation, 156 test images).</li>
+<li>Used a weighted loss, chose models on the validation set and evaluated once on the held-out test set.</li></ul>
+<div class="wrap"><table class="res"><tr><th>Model</th><th>Accuracy</th><th>AUC</th><th>Sensitivity</th><th>Specificity</th></tr>
+<tr><td>ViT-Small</td><td>89.74%</td><td>0.935</td><td>78.57%</td><td>93.86%</td></tr>
+<tr><td>ResNet-18</td><td>87.18%</td><td>0.873</td><td>66.67%</td><td>94.74%</td></tr>
+<tr><td>Custom CNN</td><td>83.97%</td><td>0.876</td><td>76.19%</td><td>86.84%</td></tr></table></div>
+<p><a href="https://github.com/faisalkh523/BreastMNIST_Medical_Imaging_Project.git" target="_blank" rel="noopener">View code on GitHub</a></p></article>
+
+<article class="card"><div class="when">Mar 2026 · KodeHauz, Machine Learning core task</div><h3>Breast Cancer Diagnostic Classifier</h3>
+<div class="tags"><span class="tag">PyTorch</span><span class="tag">Wisconsin Diagnostic dataset</span></div>
+<ul><li>Built a 3-layer neural network to classify breast masses as benign or malignant.</li><li>Used feature scaling and stratified splitting, and reached 98.25% accuracy.</li></ul>
+<p><a href="https://github.com/faisalkh523/ML_And_Deep_Learning_Fundamentals/blob/main/Breast_Cancer_Dataset_Classifier_Task.ipynb" target="_blank" rel="noopener">View notebook on GitHub</a></p></article>
+
+<article class="card"><div class="when">Feb 2020 – Aug 2021 · HND thesis, HAFED Poly Kazaure</div><h3>Microcontroller-based Simple Pendulum</h3>
+<div class="tags"><span class="tag">Arduino Uno</span><span class="tag">C/C++</span><span class="tag">Proteus</span></div>
+<ul><li>Designed and simulated the circuit in Proteus.</li><li>Built the bob swinging unit and connected the sensor, LCD, SD card and buzzer to an Arduino Uno.</li><li>Programmed the Arduino in C/C++ and built the final unit on Veroboard.</li></ul></article>
+</div></section>
+<section><h2>Publication</h2>
+<div class="row"><div class="when">Jan 2025</div><div><h3>Design and Construction of a Microcontroller Base Simple Pendulum with an SD Card Module</h3><p class="where">Faisal K.H, Haruna S, Abdulhamid Y.W, Anas Y. Journal of Computational Mechanics, Power System and Control, Vol. 8 No. 1.</p><a href="https://publisher.resbee.org/jcmps/archive/v8i1/a3.html" target="_blank" rel="noopener">Read the paper</a></div></div></section>
+</div>
+
+<!-- ABOUT -->
+<div class="view" id="v-about">
+<h1>About me</h1>
+<section class="two" style="margin-top:1.5rem"><div>
+<p class="lead">I’m a First-Class Computer Engineering graduate with research interests in artificial intelligence, machine learning and computer vision.</p>
+<p>Computer vision in healthcare is what drives me. I’m committed to becoming a researcher in medical imaging, contributing to earlier detection and diagnosis of life-threatening diseases such as cancer, cardiovascular disease and brain tumours.</p>
+<p>I bring a strong technical foundation, good problem-solving skills, a fast learning curve and a collaborative mindset.</p></div>
+<div><h3>Skills</h3>
+<div class="tags"><span class="tag">Python</span><span class="tag">C/C++</span><span class="tag">MATLAB</span><span class="tag">Machine learning</span><span class="tag">Deep learning</span><span class="tag">CNNs</span><span class="tag">PyTorch</span><span class="tag">OpenCV</span><span class="tag">NumPy</span><span class="tag">Pandas</span><span class="tag">Scikit-learn</span><span class="tag">Matplotlib</span><span class="tag">Jupyter</span><span class="tag">Spyder</span><span class="tag">Google Colab</span><span class="tag">Git</span><span class="tag">TorchScript</span><span class="tag">PySide/QML</span></div>
+<p><b>Data science:</b> data collection, preprocessing, analysis and visualisation.<br><b>Soft skills:</b> leadership, teamwork, critical thinking, creativity, complex problem-solving.<br><b>Language:</b> English (proficient in writing, speaking, listening and reading).</p></div></section>
+
+<section><h2>Experience</h2>
+<div class="row"><div class="when">Nov 2026 – now</div><div><h3>Python Software Programmer, Graduate Trainee</h3><p class="where">NCDMB / Renaissance Africa Energy Company Limited · Port Harcourt</p><ul><li>Structured oil and gas field readiness training in Python and software development.</li><li>Building Python applications for well log processing, production data management, reservoir analysis, predictive maintenance and integrated field operations.</li><li>On-the-job placement with an oil and gas company starts February 2027, applying Python to real field data.</li></ul></div></div>
+<div class="row"><div class="when">Dec 2024 – May 2025</div><div><h3>Machine Learning Intern</h3><p class="where">Brilliant ESystem Limited · Kano</p><ul><li>Preprocessed categorical and time-based features for model input.</li><li>Built predictive models for sales, rental prices and salaries using location and time trends.</li><li>Gained hands-on experience in classical machine learning, deep learning and CNNs.</li></ul></div></div>
+<div class="row"><div class="when">Apr 2024 – Jul 2024</div><div><h3>Information Technology Intern</h3><p class="where">Centre for Information Technology, Bayero University Kano</p><ul><li>Supported IT infrastructure troubleshooting and maintenance for university systems.</li><li>Gained hands-on experience in networking and technical support.</li></ul></div></div>
+<div class="row"><div class="when">Jul 2021 – Jun 2025</div><div><h3>Mathematics and Physics Teacher</h3><p class="where">Asahaba College Kofar Ruwa · Kano</p><ul><li>Taught mathematics and physics to over 200 high school students.</li><li>Prepared lesson notes, ran lab sessions, and set, marked and graded assessments and exams.</li></ul></div></div></section>
+
+<section><h2>Education</h2>
+<div class="row"><div class="when">Nov 2021 – Jun 2026</div><div><h3>B.Eng. Computer Engineering, First Class Honours</h3><p class="where">Bayero University Kano · CGPA 4.70/5.00 (3.77/4.00) · Top 1%</p><p>Digital Signal Processing, Advanced Topics in Computer Engineering, AI/Expert Systems, Python Programming, System Programming using C++, Computational Techniques, Computer Application, Engineering Mathematics, Engineering Statistics, Computer Architecture, Microcomputer Hardware and Software.</p></div></div>
+<div class="row"><div class="when">Mar 2019 – Nov 2021</div><div><h3>Higher National Diploma, Computer Engineering Technology</h3><p class="where">Hussaini Adamu Federal Polytechnic Kazaure · Distinction, CGPA 3.81/4.00 · Top 1%</p><p>C Programming, Advanced Algebra, Advanced Calculus, Data Structure, Numerical Method, Artificial Intelligence, Statistical Method, Computer Graphics.</p></div></div>
+<div class="row"><div class="when">Oct 2016 – Mar 2019</div><div><h3>National Diploma, Computer Engineering</h3><p class="where">Hussaini Adamu Federal Polytechnic Kazaure · Distinction, CGPA 3.75/4.00 · Top 1%</p><p>Algebra and Elementary Trigonometry, Introduction to Statistics, Computer Programming, Logic and Linear Algebra, Assembly Language.</p></div></div></section>
+
+<section><h2>Honours and awards</h2>
+<div class="row"><div class="when">Jun 2026</div><div><h3>Best Graduating Student, Computer Engineering</h3><p class="where">Bayero University Kano</p></div></div>
+<div class="row"><div class="when">Jun 2024</div><div><h3>Best Graduating Student, Computer Engineering (2020)</h3><p class="where">HAFED Poly Kazaure</p></div></div>
+<div class="row"><div class="when">May 2019</div><div><h3>Best Graduating Student, Computer Engineering (2017/2018)</h3><p class="where">HAFED Poly Kazaure</p></div></div></section>
+
+<section><h2>Leadership and volunteering</h2>
+<div class="row"><div class="when">Apr 2025 – now</div><div><h3>Data Science and AI Trainer</h3><p class="where">Data Science Nigeria, Bayero University Kano</p><p>Supporting training activities, mentoring community members and advancing AI knowledge on campus.</p></div></div>
+<div class="row"><div class="when">Sep 2024 – Jun 2025</div><div><h3>Parliament Secretary</h3><p class="where">Nigerian Institute of Electrical and Electronics Engineers (NIEEE), Bayero University Kano</p><p>Documented parliament proceedings and conveyed circulars to parliamentarians and students for the speaker.</p></div></div>
+<div class="row"><div class="when">Feb – Mar 2023</div><div><h3>Presiding Officer</h3><p class="where">Independent National Electoral Commission (INEC)</p><p>Presided over a polling unit, supervised poll clerks, protected the secrecy of the ballot and delivered the result to the returning officer.</p></div></div>
+<div class="row"><div class="when">Jan 2020 – Jul 2021</div><div><h3>Vice President (General Duty)</h3><p class="where">National Association of Kano State Students (NAKSS), HAFED Poly Chapter</p><p>Coordinated chapter executives, acted for the President in his absence, and gave an orientation lecture on maintaining good academic standing.</p></div></div></section>
+
+<section><h2>Certifications</h2>
+<div class="row"><div class="when">Jul 2026</div><div>Data Scientist Associate (DataCamp) · Introduction to Artificial Intelligence (IBM) · Camera and Imaging (Columbia University, Coursera) · Basic Information Literacy (State University of New York, Coursera)</div></div>
+<div class="row"><div class="when">Jun 2026</div><div>Elements of Artificial Intelligence (University of Helsinki)</div></div>
+<div class="row"><div class="when">May 2026</div><div>Introduction to Deep Learning with PyTorch (DataCamp)</div></div>
+<div class="row"><div class="when">Mar 2025</div><div>Python Programming Fellowship (Arewa Data Science Academy)</div></div></section>
+
+<section><h2>Memberships, conferences and workshops</h2>
+<div class="row"><div class="when">Memberships</div><div>Nigerian Society of Engineers (NSE), since Jun 2026 · International Association of Engineers (IAENG), since Mar 2026</div></div>
+<div class="row"><div class="when">Aug 2026</div><div>AI for Research and Academic Writing, Directorate of Research, Innovation and Partnership, BUK</div></div>
+<div class="row"><div class="when">Jan 2025</div><div>The Potential and Impact of Big Data on Nigeria’s Electrical and Communications Sector, NIEEE BUK</div></div>
+<div class="row"><div class="when">Jan 2025</div><div>Personal AI Operating System: The Way Forward to Building the Next Generation of Personalized Robotics Systems, NIEEE BUK</div></div></section>
+</div>
+
+<!-- CONTACT -->
+<div class="view" id="v-contact">
+<h1>Contact</h1>
+<p class="lead">Open to research positions, graduate study, internships and collaborations in medical imaging and machine learning.</p>
+<section class="two contact" style="margin-top:1.5rem">
+<div>
+<a class="big" href="mailto:faisalkh523@gmail.com"><small>Email</small>faisalkh523@gmail.com</a>
+<a class="big" href="tel:+2348038564249"><small>Phone</small>(+234) 803 856 4249</a>
+<a class="big" href="https://github.com/Faisalkh523" target="_blank" rel="noopener"><small>GitHub</small>Faisalkh523</a>
+<a class="big" href="https://www.linkedin.com/search/results/all/?keywords=Faisal%20Khalid%20Hassan" target="_blank" rel="noopener"><small>LinkedIn</small>Faisal Khalid Hassan</a>
+<p style="margin-top:1rem;color:var(--mute)">Based in Kano, Nigeria. Currently training in Port Harcourt.</p>
+</div>
+<div><h3 style="margin-bottom:1rem">Send a message</h3>
+<form id="f"><label>Your name<input id="n" required autocomplete="name"></label><label>Your email<input id="e" type="email" required autocomplete="email"></label><label>Message<textarea id="m" rows="5" required></textarea></label><button class="btn p" type="submit">Open in my email app</button><p class="cap" id="ok" role="status"></p></form></div>
+</section></div>
+</main>
+<footer>© 2026 Faisal Khalid Hassan</footer>
+
+<script>
+(function(){
+var views=["home","projects","about","contact"];
+function route(){
+  var h=(location.hash||"#home").slice(1);if(views.indexOf(h)<0)h="home";
+  views.forEach(function(v){document.getElementById("v-"+v).classList.toggle("show",v===h)});
+  document.querySelectorAll("nav a").forEach(function(a){a.classList.toggle("on",a.dataset.v===h);a.setAttribute("aria-current",a.dataset.v===h?"page":"false")});
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",route);route();
+
+// theme
+var T=document.getElementById("th");
+T.addEventListener("click",function(){
+  var d=document.documentElement,dark=d.dataset.theme?d.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;
+  d.dataset.theme=dark?"light":"dark";
+});
+
+// contact -> mailto
+document.getElementById("f").addEventListener("submit",function(ev){
+  ev.preventDefault();
+  var n=document.getElementById("n").value,e=document.getElementById("e").value,m=document.getElementById("m").value;
+  location.href="mailto:faisalkh523@gmail.com?subject="+encodeURIComponent("Portfolio message from "+n)+"&body="+encodeURIComponent(m+"\n\n"+n+" ("+e+")");
+  document.getElementById("ok").textContent="Your email app should open with the message ready to send.";
+});
+})();
+</script>
+</body>
+</html>
